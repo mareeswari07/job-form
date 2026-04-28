@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Careers - Apply Now</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+}
+
+.wrapper{
+  display:flex;
+  width:90%;
+  max-width:1000px;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* 🔥 Changed Left Gradient */
+.left{
+  flex:1;
+  background: linear-gradient(135deg, #7b2ff7, #f107a3);
+  color:white;
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.left h1{
+  font-size:32px;
+  margin-bottom:15px;
+}
+
+.left p{
+  opacity:0.9;
+  line-height:1.6;
+}
+
+.left .tag{
+  margin-top:20px;
+  font-size:14px;
+  opacity:0.8;
+}
+
+/* Right side */
+.right{
+  flex:1.2;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding:40px;
+  color:#fff;
+}
+
+.right h2{
+  margin-bottom:20px;
+}
+
+/* Form */
+.form-group{
+  margin-bottom:18px;
+}
+
+label{
+  font-size:13px;
+  color:#bbb;
+  display:block;
+  margin-bottom:5px;
+}
+
+input, select, textarea{
+  width:100%;
+  padding:10px;
+  border:1px solid #333;
+  border-radius:8px;
+  outline:none;
+  background: rgba(255,255,255,0.05);
+  color:#fff;
+  transition:0.3s;
+  font-size:14px;
+}
+
+input::placeholder, textarea::placeholder{
+  color:#777;
+}
+
+/* 🔥 Focus color changed */
+input:focus, select:focus, textarea:focus{
+  border-color:#f107a3;
+  box-shadow:0 0 8px rgba(241,7,163,0.5);
+}
+
+/* 🔥 Button changed */
+.btn{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:30px;
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 25px rgba(241,7,163,0.4);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .wrapper{
+    flex-direction:column;
+  }
+
+  .left{
+    text-align:center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="wrapper">
+
+  <div class="left">
+    <h1>Join Our Team </h1>
+    <p>
+      Build your future with us. We’re hiring passionate developers and designers 
+      ready to create impactful digital experiences.
+    </p>
+    <div class="tag">Careers | Innovation | Growth</div>
+  </div>
+
+  <div class="right">
+    <h2>Apply Now</h2>
+
+    <form>
+      <div class="form-group">
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+      </div>
+
+      <div class="form-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="form-group">
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+      </div>
+
+      <div class="form-group">
+        <label>Position</label>
+        <select>
+          <option>Select role</option>
+          <option>Frontend Developer</option>
+          <option>Backend Developer</option>
+          <option>UI/UX Designer</option>
+          <option>Software Engineer</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Experience (Years)</label>
+        <input type="number" placeholder="Years of experience">
+      </div>
+
+      <div class="form-group">
+        <label>Upload Resume</label>
+        <input type="file">
+      </div>
+
+      <div class="form-group">
+        <label>Cover Letter</label>
+        <textarea rows="4" placeholder="Write something..."></textarea>
+      </div>
+
+      <button class="btn">Apply Now</button>
+    </form>
+  </div>
+
+</div>
+
+</body>
+</html>
